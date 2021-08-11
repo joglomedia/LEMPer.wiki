@@ -102,11 +102,11 @@ The `.env` file contains configuration parameters (environment variables) used d
 
 ### DNS Variables [dns]
 
-Not implemented yet.
+- Not implemented yet.
 
 ### Mail Variables [mail]
 
-Experimental, not fully tested.
+- Experimental, not fully tested.
 
 ### Certbot Variables [certbot]
 
