@@ -49,7 +49,7 @@ The `.env` file contains configuration parameters (environment variables) used d
 - `RSA_PUB_KEY` - The strings value of the RSA public key file generated from _ssh_keygen_. Follow this tutorial *[SSH Passwordless Login Using SSH Keygen Authentication](https://masedi.net/ssh-passwordless-login)* to setup public-private key pairs.
 - `KEY_HASH_LENGTH` - The length of the hash value of the RSA public key. The valid value is `2048` or `4096`, and the default value is `2048`.
 
-For further reading:
+#### For further reading
 
 - [SSH Passwordless Login Using SSH Keygen Auth](https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/)
 - [SSH Copy Id](https://www.ssh.com/academy/ssh/copy-id)
