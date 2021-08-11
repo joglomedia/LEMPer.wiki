@@ -56,4 +56,4 @@ Adjust all the parameters to your needs.
 
 The `.env` file contains configuration parameters (environment variables) used during installation. Each of environment variables are grouped in a section. The section names represents the software stack names.
 
-Please, read the full configuration parameters list in the [Configuration Parameters](/joglomedia/LEMPer/wiki/Configuration) section of this Wiki.
+Please, read the full configuration parameters list in the [Configuration Parameters](/joglomedia/LEMPer/wiki/2-Configuration) section of this Wiki.
