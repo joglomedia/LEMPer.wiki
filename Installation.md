@@ -89,8 +89,8 @@ The `.env` file contains configuration parameters (environment variables) used d
 
 For further reading:
 
-- [https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/]
-- [https://www.ssh.com/academy/ssh/copy-id]
+- [SSH Passwordless Login Using SSH Keygen Auth](https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/)
+- [SSH Copy Id](https://www.ssh.com/academy/ssh/copy-id)
 
 #### Nginx Variables [nginx]
 
