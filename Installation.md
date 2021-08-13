@@ -26,14 +26,14 @@ If you are not familiar with Git or doesn't have Git installed, you can download
 ```bash
 mkdir -p /path/to/directory
 cd /path/to/directory
-wget -O lemper-stack.tar.gz https://github.com/joglomedia/LEMPer/archive/refs/tags/v3.1.0.tar.gz
+wget -O lemper-stack.tar.gz https://github.com/joglomedia/LEMPer/archive/refs/tags/v2.4.0.tar.gz
 tar -xvf lemper-stack.tar.gz
 ```
 
-After those operations, you should have a directory named `LEMPer-v3.1.0` in your current directory. The version number of LEMPer Stack is `v3.1.0`, its number depend on the version that you have downloaded. Now, `cd` to the `LEMPer-v3.1.0` directory.
+After those operations, you should have a directory named `LEMPer-v2.4.0` in your current directory. The version number of LEMPer Stack is `v2.4.0`, its number depend on the version that you have downloaded. Now, `cd` to the `LEMPer-v2.4.0` directory.
 
 ```bash
-cd LEMPer-v3.1.0
+cd LEMPer-v2.4.0
 ```
 
 ## Configure the LEMPer Stack Installation
@@ -56,4 +56,4 @@ Adjust all the parameters to your needs.
 
 The `.env` file contains configuration parameters (environment variables) used during installation. Each of environment variables are grouped in a section. The section names represents the software stack names.
 
-Please, read the full configuration parameters list in the [Configuration Parameters](/joglomedia/LEMPer/wiki/2-Configuration) section of this Wiki.
+Please, read the full configuration parameters list in the [Configuration Parameters](/joglomedia/LEMPer/wiki/Configuration) section of this Wiki.
