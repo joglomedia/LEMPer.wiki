@@ -111,7 +111,7 @@ The `.env` file contains configuration parameters (environment variables) used d
 
 ### Certbot Variables [certbot]
 
-- `INSTALL_CERTBOT` - If this is set to `true`, the LEMPer Stack will install Certbot. The valid value is `true` or `false`, and the default value is `true`. It is hihgly recommended to set this parameter to `true` because LEMPer Stack uses it to manage SSL Certificates from Let's Encrypt.
+- `INSTALL_CERTBOT` - If this is set to `true`, the LEMPer Stack will install Certbot. The valid value is `true` or `false`, and the default value is `true`. It is hihgly recommended to set this parameter to `true` because LEMPer Stack uses `Certbot` to manage SSL Certificates from `Let's Encrypt`.
 
 ### Firewall Variables [firewall]
 
