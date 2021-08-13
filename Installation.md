@@ -18,7 +18,7 @@ Then, you can change to the LEMPer directory:
 
 ```bash
 cd LEMPer && \
-git checkout master
+git checkout v2.4.0
 ```
 
 If you are not familiar with Git or doesn't have Git installed, you can download the repository as a zip file from the [releases page](https://github.com/joglomedia/LEMPer/releases). We recommend you to download the zip file from the latest version, then extract it to a directory on your machine.
