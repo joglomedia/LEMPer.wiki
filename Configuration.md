@@ -65,7 +65,8 @@ The `.env` file contains configuration parameters (environment variables) used d
 ### PHP Variables [php]
 
 - `INSTALL_PHP` - If this is set to `true`, the LEMPer Stack will install PHP. The valid value is `true` or `false`, and the default value is `true`.
-- `PHP_VERSION` - The version of PHP to install. Currently supported version are `7.3`, `7.4`, `8.0`, and the default value is `7.4`.
+- `PHP_VERSIONS` - The version of PHP to install, currently supported version are `7.3`, `7.4`, `8.0`. Installing multiple versions is supported, separate version by space, e.g. the default value is `PHP_VERSIONS="7.4 8.0"`.
+- `PHP_EXTENSIONS` - Additional PHP modules (extensions) to install. Installing multiple extension is supported, separate version by space, e.g. `PHP_EXTENSIONS="php7.4-curl php7.4-mbstring"`.
 
 ### MySQL/MariaDB Variables [mysql]
 
